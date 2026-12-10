@@ -1,0 +1,31 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+backend/target/
+*.class
+*.war
+
+# Node.js / Expo
+node_modules/
+mobile-app/node_modules/
+mobile-app/.expo/
+mobile-app/dist/
+mobile-app/web-build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
