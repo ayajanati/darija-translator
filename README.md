@@ -44,7 +44,6 @@ Darija-Translator/
 ├── python-client/
 ├── mobile-app/
 ├── docs/
-├── README.md
 ├── .gitignore
 └── .env.example
 ```
@@ -127,7 +126,7 @@ Install dependencies and start the Expo development server.
 
 ## UML Documentation
 
-The `docs/architecture` directory contains the system's UML diagrams:
+The `docs/` directory contains the system's UML diagrams:
 
 - Class Diagram
 - Deployment Diagram
